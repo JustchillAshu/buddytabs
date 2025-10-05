@@ -1,0 +1,79 @@
+# Copyright (C) 2025 justchill
+# This file is distributed under the GPL2.
+msgid ""
+msgstr ""
+"Project-Id-Version: buddytabs 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/buddytabs\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-10-04T06:40:08+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.10.0\n"
+"X-Domain: buddytabs\n"
+
+#. Plugin Name of the plugin
+#: C:\Users\ashus\Local Sites\roadmap\app\public\wp-content\plugins\buddytabs\buddytabs.php
+#: includes/class-buddytabs-admin.php:29
+msgid "buddytabs"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: C:\Users\ashus\Local Sites\roadmap\app\public\wp-content\plugins\buddytabs\buddytabs.php
+msgid "https://example.com/"
+msgstr ""
+
+#. Description of the plugin
+#: C:\Users\ashus\Local Sites\roadmap\app\public\wp-content\plugins\buddytabs\buddytabs.php
+msgid "A plugin to create a redirect tab in BuddyPress user profiles."
+msgstr ""
+
+#. Author of the plugin
+#: C:\Users\ashus\Local Sites\roadmap\app\public\wp-content\plugins\buddytabs\buddytabs.php
+msgid "justchill"
+msgstr ""
+
+#: buddytabs.php:100
+msgid "buddytabs requires BuddyPress to be installed and activated."
+msgstr ""
+
+#: buddytabs.php:107
+msgid "buddytabs requires the BuddyPress Extended Profile component to be active."
+msgstr ""
+
+#: includes/class-buddytabs-admin.php:28
+#: includes/class-buddytabs-admin.php:52
+msgid "buddytabs Settings"
+msgstr ""
+
+#: includes/class-buddytabs-admin.php:70
+msgid "Tab Settings"
+msgstr ""
+
+#: includes/class-buddytabs-admin.php:77
+msgid "Singular Name"
+msgstr ""
+
+#: includes/class-buddytabs-admin.php:79
+#: includes/class-buddytabs-frontend.php:32
+msgid "My Tab"
+msgstr ""
+
+#: includes/class-buddytabs-admin.php:88
+msgid "Plural Name"
+msgstr ""
+
+#: includes/class-buddytabs-admin.php:90
+msgid "My Tabs"
+msgstr ""
+
+#: includes/class-buddytabs-admin.php:99
+msgid "Embed URL"
+msgstr ""
+
+#: includes/class-buddytabs-admin.php:110
+msgid "Enable Tab"
+msgstr ""
