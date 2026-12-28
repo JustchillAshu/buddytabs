@@ -3,12 +3,14 @@
 **Contributors:** justchill  
 **Tags:** buddypress, tabs, redirect  
 **Requires at least:** 6.0  
-**Tested up to:** 6.8  
+**Tested up to:** 7.2  
 **Stable tag:** 2.0.0  
 **License:** GPLv2 or later  
 **License URI:** https://www.gnu.org/licenses/gpl-2.0.html  
 
 Adds your own tabs to BuddyPress profiles. Each tab shows a page of your site or links to any other.
+
+![A Member Guide tab showing a page inside a BuddyPress profile](.github/screenshots/profile.png)
 
 ## Description
 
@@ -33,7 +35,13 @@ A: No, this plugin requires BuddyPress to be installed and activated.
 
 ## Screenshots
 
-1.  The BuddyTabs settings page in the WordPress admin.
+**All your tabs in one list**
+
+![List of tabs with switches and statuses](.github/screenshots/list.png)
+
+**Edit with a preview of the profile menu**
+
+![Tab form with page, opening and visibility choices](.github/screenshots/edit.png)
 
 ## Changelog
 

@@ -2,3 +2,5 @@
 .buddytabs-link { margin: 12px 0 0; font-size: .9em; }
 .buddytabs-notice { padding: 48px 20px; border: 1px dashed currentColor; border-radius: 10px; text-align: center; }
 .buddytabs-notice p { margin: 0 0 8px; }
+/* Themes often remove the space for list markers inside profiles. */
+.buddytabs-page :is(ul, ol):not([class*="wp-block-"]:not(.wp-block-list)) { padding-left: 1.6em; }
