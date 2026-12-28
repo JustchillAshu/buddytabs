@@ -1,8 +1,10 @@
 <?php
 /**
  * Plugin Name: BuddyTabs
- * Description: A plugin to create a redirect tab in BuddyPress user profiles.
- * Version: 1.0
+ * Description: Adds your own tabs to BuddyPress profiles. Each tab shows a page of your site or links to any other.
+ * Version: 2.0.0
+ * Requires at least: 6.0
+ * Requires PHP: 7.4
  * Author: justchill
  * License: GPL2
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -45,63 +47,41 @@ final class buddytabs {
     private function __construct() {
         $this->define_constants();
         add_action( 'bp_include', array( $this, 'init' ) );
+        add_action( 'admin_notices', array( $this, 'buddypress_not_active_notice' ) );
     }
 
     /**
      * Define constants.
      */
     private function define_constants() {
+        define( 'BUDDYTABS_VERSION', '2.0.0' );
         define( 'BUDDYTABS_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
+        define( 'BUDDYTABS_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
+        define( 'BUDDYTABS_BASENAME', plugin_basename( __FILE__ ) );
     }
 
     /**
-     * Initialize the plugin.
+     * Initialize the plugin. Runs only when BuddyPress is active.
      */
     public function init() {
-        if ( ! $this->check_dependencies() ) {
-            return;
-        }
-
         $this->includes();
-    }
-
-    /**
-     * Check dependencies.
-     *
-     * @return bool
-     */
-    private function check_dependencies() {
-        if ( ! function_exists( 'buddypress' ) ) {
-            add_action( 'admin_notices', array( $this, 'buddypress_not_active_notice' ) );
-            return false;
-        }
-
-        if ( ! bp_is_active( 'xprofile' ) ) {
-            add_action( 'admin_notices', array( $this, 'xprofile_not_active_notice' ) );
-            return false;
-        }
-
-        return true;
     }
 
     /**
      * BuddyPress not active notice.
      */
     public function buddypress_not_active_notice() {
-        echo '<div class="error"><p>' . esc_html__( 'buddytabs requires BuddyPress to be installed and activated.', 'buddytabs' ) . '</p></div>';
-    }
-
-    /**
-     * Extended Profile component not active notice.
-     */
-    public function xprofile_not_active_notice() {
-        echo '<div class="error"><p>' . esc_html__( 'buddytabs requires the BuddyPress Extended Profile component to be active.', 'buddytabs' ) . '</p></div>';
+        if ( ! function_exists( 'buddypress' ) && current_user_can( 'activate_plugins' ) ) {
+            echo '<div class="notice notice-error"><p>' . esc_html__( 'BuddyTabs requires BuddyPress to be installed and activated.', 'buddytabs' ) . '</p></div>';
+        }
     }
 
     /**
      * Include required files.
      */
     private function includes() {
+        require_once BUDDYTABS_PLUGIN_DIR . 'includes/class-buddytabs-tabs.php';
+
         if ( is_admin() ) {
             require_once BUDDYTABS_PLUGIN_DIR . 'includes/class-buddytabs-admin.php';
         }

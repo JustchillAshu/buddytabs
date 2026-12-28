@@ -2,17 +2,17 @@
 
 **Contributors:** justchill  
 **Tags:** buddypress, tabs, redirect  
-**Requires at least:** 5.0  
+**Requires at least:** 6.0  
 **Tested up to:** 6.8  
-**Stable tag:** 1.0  
+**Stable tag:** 2.0.0  
 **License:** GPLv2 or later  
 **License URI:** https://www.gnu.org/licenses/gpl-2.0.html  
 
-A simple plugin to add a redirect tab to BuddyPress user profiles.
+Adds your own tabs to BuddyPress profiles. Each tab shows a page of your site or links to any other.
 
 ## Description
 
-BuddyTabs allows you to add a custom tab to BuddyPress user profiles that redirects to a URL of your choice. The tab name and URL can be configured in the settings.
+BuddyTabs adds your own tabs to every BuddyPress profile. A tab shows a page of your site right inside the profile, or links to any other address. You choose the name, the place in the menu and who sees it. If another site doesn't allow being shown inside yours, members get a link instead.
 
 ## Installation
 
@@ -22,8 +22,11 @@ BuddyTabs allows you to add a custom tab to BuddyPress user profiles that redire
 
 ## Frequently Asked Questions
 
-**Q: Where can I configure the tab name and URL?**  
-A: The settings are located in the WordPress admin dashboard under Settings > BuddyTabs.
+**Q: Where do I add tabs?**  
+A: In the WordPress admin under Settings > BuddyTabs.
+
+**Q: My page looks different inside a profile. Why?**  
+A: Pages made with the block editor or classic editor work best. For pages made with a page builder, choose "Go to it".
 
 **Q: Does this plugin work without BuddyPress?**  
 A: No, this plugin requires BuddyPress to be installed and activated.
@@ -33,6 +36,16 @@ A: No, this plugin requires BuddyPress to be installed and activated.
 1.  The BuddyTabs settings page in the WordPress admin.
 
 ## Changelog
+
+### 2.0.0
+*   Create as many tabs as you need, and switch or delete them from one list.
+*   Show a page of your own site right inside the profile, without a frame.
+*   Choose whether a tab stays in the profile or goes to the page.
+*   Choose who sees a tab and its place in the menu, with a preview.
+*   Your tab from version 1.0 is kept.
+*   Fixed: sites that forbid embedding showed an empty tab. Members now get a link.
+*   Fixed: a tab named like a BuddyPress tab, such as Activity, never appeared.
+*   The Extended Profiles component is no longer required.
 
 ### 1.0
 *   Initial release.
