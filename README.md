@@ -43,6 +43,10 @@ A: No, this plugin requires BuddyPress to be installed and activated.
 
 ![Tab form with page, opening and visibility choices](.github/screenshots/edit.png)
 
+## Roadmap
+
+See what is planned for the next release in the [roadmap](docs/ROADMAP.md).
+
 ## Changelog
 
 ### 1.0.0
