@@ -51,7 +51,7 @@ class BuddyTabs_Tabs {
         $tabs = get_option( self::OPTION, null );
 
         if ( ! is_array( $tabs ) ) {
-            $tabs = self::from_version_1();
+            $tabs = self::from_old_settings();
         }
 
         foreach ( $tabs as $id => $tab ) {
@@ -62,11 +62,11 @@ class BuddyTabs_Tabs {
     }
 
     /**
-     * The single tab of version 1.0, which had its own options.
+     * The single tab saved by early builds, which used separate options.
      *
      * @return array[]
      */
-    private static function from_version_1() {
+    private static function from_old_settings() {
         $url = (string) get_option( 'buddy_tabs_embed_url', '' );
 
         if ( '' === $url ) {

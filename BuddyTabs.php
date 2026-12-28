@@ -2,7 +2,7 @@
 /**
  * Plugin Name: BuddyTabs
  * Description: Adds your own tabs to BuddyPress profiles. Each tab shows a page of your site or links to any other.
- * Version: 2.0.0
+ * Version: 1.0.0
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: justchill
@@ -54,7 +54,7 @@ final class buddytabs {
      * Define constants.
      */
     private function define_constants() {
-        define( 'BUDDYTABS_VERSION', '2.0.0' );
+        define( 'BUDDYTABS_VERSION', '1.0.0' );
         define( 'BUDDYTABS_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
         define( 'BUDDYTABS_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
         define( 'BUDDYTABS_BASENAME', plugin_basename( __FILE__ ) );

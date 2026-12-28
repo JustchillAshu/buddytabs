@@ -4,7 +4,7 @@
 **Tags:** buddypress, tabs, redirect  
 **Requires at least:** 6.0  
 **Tested up to:** 7.2  
-**Stable tag:** 2.0.0  
+**Stable tag:** 1.0.0  
 **License:** GPLv2 or later  
 **License URI:** https://www.gnu.org/licenses/gpl-2.0.html  
 
@@ -45,20 +45,14 @@ A: No, this plugin requires BuddyPress to be installed and activated.
 
 ## Changelog
 
-### 2.0.0
+### 1.0.0
+*   First public release.
 *   Create as many tabs as you need, and switch or delete them from one list.
 *   Show a page of your own site right inside the profile, without a frame.
 *   Choose whether a tab stays in the profile or goes to the page.
 *   Choose who sees a tab and its place in the menu, with a preview.
-*   Your tab from version 1.0 is kept.
-*   Fixed: sites that forbid embedding showed an empty tab. Members now get a link.
-*   Fixed: a tab named like a BuddyPress tab, such as Activity, never appeared.
-*   The Extended Profiles component is no longer required.
-
-### 1.0
-*   Initial release.
 
 ## Upgrade Notice
 
-### 1.0
-*   Initial release.
+### 1.0.0
+*   First public release.
